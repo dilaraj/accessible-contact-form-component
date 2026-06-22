@@ -1,0 +1,98 @@
+.contact-form-master-container {
+  background-color: hsl(0, 0%, 100%);
+  max-width: 40em;
+  padding: 1.5em;
+  border-radius: 15px ;
+  width: 80vw;
+}
+
+.heading {
+  color: hsl(187, 24%, 22%);
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+form {
+  padding-top: 2em;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+label {
+  font-weight: 400;
+  color: hsl(187, 24%, 22%);
+  font-size: 1rem;
+  padding-bottom: 0.5em;
+}
+
+label span {
+  color: hsl(169, 82%, 27%);
+}
+
+input,
+.radioButtons,
+textarea {
+  border: 0.75px solid hsl(187, 24%, 22%);
+  border-radius: 5px;
+  height: 2.5em;
+  padding: 0.25em 1em;
+  margin-bottom: 1.5em;
+  font-size: 1rem;
+  font-family: 'Karla', sans-serif;
+  font-weight: 400;
+}
+
+textarea {
+  height: auto;
+  padding: 1em;
+}
+
+.radioButtons input[type="radio"] {
+  margin-bottom: 0;
+  width: auto;
+  height: 1em;
+  accent-color: hsl(186, 15%, 59%);
+}
+
+.radio-btn-container label:nth-of-type(2) {
+  margin-top: 0.75em;
+}
+
+.radioButtons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.75em;
+}
+
+.radioButtons span {
+  color: hsl(187, 24%, 22%);
+}
+
+.consent-container {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+.consent-text {
+  color: hsl(187, 24%, 22%);
+}
+
+.consent-container input[type="checkbox"] {
+  margin-bottom: 0;
+  transform: scale(0.75);
+  accent-color: hsl(186, 15%, 59%);
+}
+
+.submit-button {
+  background-color: hsl(169, 82%, 27%);
+  border-radius: 8px;
+  border: none;
+  padding: 1.25em 0;
+  margin-top: 2em;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
